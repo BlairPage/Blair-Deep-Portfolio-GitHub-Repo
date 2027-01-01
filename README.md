@@ -1,10 +1,10 @@
 # Blair Page — The Deep Portfolio
 
-**By Blair Page (Blairyfairy)** · Immersive underwater 3D professional portfolio.
+**By Blair Page (BlairPage)** · Immersive underwater 3D professional portfolio.
 
-**Live destination after deployment:** https://blairyfairy.github.io/Blair-Deep-Portfolio/
+**Live destination after deployment:** https://blairpage.github.io/Blair-Deep-Portfolio/
 
-**Original portfolio:** https://blairyfairy.github.io/BlairPage/
+**Original portfolio:** https://blairpage.github.io/BlairPage/
 
 ## What this is
 An interactive 3D underwater gallery with procedurally animated fish, coral, particles, illuminated clickable reef stations, an accessible 2D navigation drawer, responsive mobile layout, and real links to Blair Page's current portfolio, projects, ATS research, Credly profile and games.
@@ -28,7 +28,7 @@ Open http://localhost:3000. To test production build run `npm run build` and ser
 2. Upload all files in this ZIP to the repository root, including `.github/workflows/deploy.yml`.
 3. Under **Settings → Pages**, set **Source: GitHub Actions**.
 4. Push to `main`; GitHub Actions will install dependencies, type-check, build static pages and deploy `out/`.
-5. Your page should become available at https://blairyfairy.github.io/Blair-Deep-Portfolio/ after a successful workflow.
+5. Your page should become available at https://blairpage.github.io/Blair-Deep-Portfolio/ after a successful workflow.
 
 **Important:** `next.config.mjs` has a hardcoded repository name for the production base path. If you rename the repository, change `repo` there too. This is a static deployment; no Next.js server is needed.
 
@@ -47,9 +47,9 @@ The shipped fish are modeled procedurally in Three.js so the site runs without B
 ## Credits and rights
 **Website concept and portfolio presentation: Blair Page / Blairyfairy.** The project is an independent portfolio built on open-source web libraries. Third-party product names and marks remain their respective owners' property. The supplied personal brand photographs/art are not offered under a blanket open-source license.
 
-- GitHub: https://github.com/Blairyfairy
+- GitHub: https://github.com/BlairPage
 - LinkedIn: https://www.linkedin.com/in/blairpagedrakemccoy/
-- Original portfolio: https://blairyfairy.github.io/BlairPage/
+- Original portfolio: https://blairpage.github.io/BlairPage/
 
 ## Verification note
 Source files and ZIP structure were checked locally. npm dependencies were unavailable in the current execution environment, so a full Next.js production build and visual browser test have not been completed here; GitHub Actions performs the first real build.
